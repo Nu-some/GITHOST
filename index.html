@@ -3,15 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A simple personal webpage for Guy Claude." />
   <title>Guy Claude</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="card">
+  <main class="card">
     <h1>Hello, my name is Guy Claude</h1>
     <p>Welcome to my simple webpage.</p>
-    <button id="helloBtn">Click me</button>
-  </div>
+    <button id="helloBtn" type="button">Click me</button>
+    <p id="greeting" class="greeting" role="status" aria-live="polite" hidden></p>
+  </main>
 
   <script src="script.js"></script>
 </body>
